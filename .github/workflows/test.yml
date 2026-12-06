@@ -1,0 +1,8 @@
+name: Test Runner
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - name: 简单测试
+        run: echo "OK"
